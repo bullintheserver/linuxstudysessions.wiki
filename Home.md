@@ -1,4 +1,4 @@
-Welcome to the linuxstudysessions wiki!
+> Welcome to the linuxstudysessions wiki!
 
 Main study guide:  
     - https://learning.lpi.org/pdfstore/LPI-Learning-Material-010-160-en.pdf
