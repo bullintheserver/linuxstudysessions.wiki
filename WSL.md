@@ -1,4 +1,4 @@
-###Extra notes on WSL
+### Extra notes on WSL
 
 #### Initializing
 - Commands
