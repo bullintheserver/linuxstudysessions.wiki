@@ -1,12 +1,13 @@
 ###Extra notes on WSL
 
 #### Initializing
-- WSL Kali in Windows + initialize desktop GUI
-    - wsl -d kali-linux  
-    - kex  
-    - kex --win --stop
+- Commands
+    - Initialize with PowerShell: wsl -d kali-linux  
+    - Initialize desktop GUI: kex  
+    - Terminate desktop GUI: kex --win --stop
 
-#### OSINT Tool
-- spiderfoot -l 127.0.0.1:5001  
+#### OSINT Tools
+- Commands
+    - spiderfoot -l 127.0.0.1:5001  
 
 
