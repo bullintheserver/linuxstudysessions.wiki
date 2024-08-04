@@ -5,3 +5,6 @@ Welcome to the linuxstudysessions wiki!
 
 - Effective learning guide:  
     - https://www.supermemo.com/en/blog/twenty-rules-of-formulating-knowledge
+
+- Certification objectives:
+    - https://wiki.lpi.org/wiki/Linux_Essentials_Objectives_V1.6#1.2_Major_Open_Source_Applications_.28weight:_2.29
