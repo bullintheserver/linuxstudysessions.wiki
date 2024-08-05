@@ -8,3 +8,15 @@ Welcome to the linuxstudysessions wiki!
 
 - Certification objectives:
     - https://wiki.lpi.org/wiki/Linux_Essentials_Objectives_V1.6#1.2_Major_Open_Source_Applications_.28weight:_2.29
+
+Fun commands:  
+- `figlet` ASCII large text images
+-`cowsay` ASCII cow saying things
+` _________________________`
+`< sudo apt install cowsay >`
+ `-------------------------`
+        `\   ^__^`
+         `\  (oo)\_______`
+            `(__)\       )\/\`
+                `||----w |`
+                `||     ||`
