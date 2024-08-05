@@ -14,7 +14,7 @@ Fun commands:
 - `cowsay` ASCII cow saying things  
 
 ` _________________________`      
-`< sudo apt install cowsay >`   
+`  sudo apt install cowsay  `   
  -------------------------    
         \   ^__^              
          \  (oo)\_______      
