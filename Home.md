@@ -14,3 +14,6 @@ Welcome to the linuxstudysessions wiki!
 #### Fun commands
 - `figlet` ASCII large text images
 - `cowsay` ASCII cow saying things     
+
+#### Floss vs Foss Filosofy
+- https://www.gnu.org/philosophy/floss-and-foss.html
