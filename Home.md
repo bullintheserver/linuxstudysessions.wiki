@@ -12,11 +12,11 @@ Welcome to the linuxstudysessions wiki!
 Fun commands:  
 - `figlet` ASCII large text images
 -`cowsay` ASCII cow saying things
-` _________________________`
-`< sudo apt install cowsay >`
- `-------------------------`
-        `\   ^__^`
-         `\  (oo)\_______`
-            `(__)\       )\/\`
-                `||----w |`
-                `||     ||`
+` _________________________`  
+`< sudo apt install cowsay >`  
+ `-------------------------`  
+        `\   ^__^`  
+         `\  (oo)\_______`  
+            `(__)\       )\/\`  
+                `||----w |`  
+                `||     ||`  
