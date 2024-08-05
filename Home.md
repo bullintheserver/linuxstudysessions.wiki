@@ -1,5 +1,5 @@
 Welcome to the linuxstudysessions wiki!
-### Links
+#### Links
 - Main study guide:  
     - https://learning.lpi.org/pdfstore/LPI-Learning-Material-010-160-en.pdf
 
@@ -9,6 +9,6 @@ Welcome to the linuxstudysessions wiki!
 - Certification objectives:
     - https://wiki.lpi.org/wiki/Linux_Essentials_Objectives_V1.6#1.2_Major_Open_Source_Applications_.28weight:_2.29
 
-Fun commands:  
+#### Fun commands
 - `figlet` ASCII large text images
 - `cowsay` ASCII cow saying things     
