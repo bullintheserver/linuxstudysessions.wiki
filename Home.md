@@ -13,11 +13,11 @@ Fun commands:
 - `figlet` ASCII large text images
 - `cowsay` ASCII cow saying things  
 
-` _________________________    
-< sudo apt install cowsay >   
+` _________________________`      
+`< sudo apt install cowsay >`   
  -------------------------    
-         \   ^__^              
-          \  (oo)\_______      
+        \   ^__^              
+         \  (oo)\_______      
             (__)\       )\/\  
                 ||----w |     
                 ||     ||   `  
