@@ -12,8 +12,3 @@ Welcome to the linuxstudysessions wiki!
 Fun commands:  
 - `figlet` ASCII large text images
 - `cowsay` ASCII cow saying things     
-`        \   ^__^                
-         \  (oo)\_______        
-            (__)\       )\/\    
-                ||----w |       
-                ||     ||   `  
