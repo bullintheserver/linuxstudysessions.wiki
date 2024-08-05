@@ -9,6 +9,6 @@
 
 #### OSINT Tools
 - Commands
-    - `spiderfoot -l 127.0.0.1:5001`  
+    - `spiderfoot -l 127.0.0.1:5001` go to local address in browser
 
 
