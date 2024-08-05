@@ -15,5 +15,5 @@ Welcome to the linuxstudysessions wiki!
 - `figlet` ASCII large text images
 - `cowsay` ASCII cow saying things     
 
-#### Floss vs Foss Filosofy
+#### Floss vs Foss Philosophy
 - https://www.gnu.org/philosophy/floss-and-foss.html
