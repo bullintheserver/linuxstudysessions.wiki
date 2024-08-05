@@ -5,7 +5,6 @@
     - Initialize with PowerShell: `wsl -d kali-linux`  
     - Initialize desktop GUI: `kex`  
     - Terminate desktop GUI: `kex --win --stop`
-    - ASCII text pictures: `figlet`
 
 #### OSINT Tools
 - Commands
