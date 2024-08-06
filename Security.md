@@ -7,5 +7,5 @@ https://wiki.installgentoo.com/index.php/Anonymizing_yourself#Browsers
 https://wiki.archlinux.org/title/Firefox/Privacy  
 https://ipleak.net/  
 https://wiki.archlinux.org/title/Browser_extensions#Privacy  
+https://forums.linuxmint.com/viewtopic.php?t=412611#google_vignette  
 
-Hardening Firefox browsing:  
