@@ -11,6 +11,17 @@ Welcome to the linuxstudysessions wiki!
 
 #### Useful commands
 - For installs, use `-y` flag to auto complete `[Y/n]`
+- Write multiple files with a prefix
+``` 
+$ touch prefix{1..3}
+$ ls
+prefix1 prefix2 prefix 3
+```
+- Delete multiple files with prefix
+``` 
+$ rm prefix?
+```
+
 #### Fun commands
 - `figlet` ASCII large text images
 - `cowsay` ASCII cow saying things     
