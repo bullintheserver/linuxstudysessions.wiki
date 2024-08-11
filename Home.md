@@ -15,7 +15,7 @@ Welcome to the linuxstudysessions wiki!
 ``` 
 $ touch prefix{1..3}
 $ ls
-prefix1 prefix2 prefix 3
+prefix1 prefix2 prefix3
 ```
 - Delete multiple files with prefix
 ``` 
