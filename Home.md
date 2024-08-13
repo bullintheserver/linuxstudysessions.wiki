@@ -28,3 +28,6 @@ $ rm prefix?
 
 #### FLOSS & FOSS
 - https://www.gnu.org/philosophy/floss-and-foss.html
+
+#### Practicing
+- https://www.practicelinux.com/
