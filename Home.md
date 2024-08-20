@@ -3,6 +3,8 @@ Welcome to the linuxstudysessions wiki!
 - Main study guide:  
     - <a href="https://learning.lpi.org/pdfstore/LPI-Learning-Material-010-160-en.pdf" target="_blank">https://learning.lpi.org/pdfstore/LPI-Learning-Material-010-160-en.pdf</a>
 
+[https://learning.lpi.org/pdfstore/LPI-Learning-Material-010-160-en.pdf](https://learning.lpi.org/pdfstore/LPI-Learning-Material-010-160-en.pdf)
+
 - Effective learning guide:  
     - https://www.supermemo.com/en/blog/twenty-rules-of-formulating-knowledge
 
