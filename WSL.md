@@ -6,8 +6,3 @@
     - Initialize desktop GUI: `kex`  
     - Terminate desktop GUI: `kex --win --stop`
 
-#### OSINT Tools
-- Commands
-    - `spiderfoot -l 127.0.0.1:5001` go to local address in browser
-
-
